@@ -12,6 +12,7 @@ Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di format
 - **Dimensione font regolabile** (80%–160%) per editor e anteprima
 - **Scroll sincronizzato opzionale** tra editor e anteprima
 - **Interfaccia moderna**: notifiche toast e avviso per modifiche non salvate
+- **Schermo intero**: un click sul pulsante `⛶` nasconde le barre del browser, `Esc` per uscire
 - **Responsive**: pannelli affiancati su desktop, impilati su mobile
 
 ### ✍️ Editing
@@ -52,6 +53,7 @@ Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di format
 | `Ctrl/Cmd + B` | Grassetto |
 | `Ctrl/Cmd + I` | Corsivo |
 | `Ctrl/Cmd + K` | Link |
+| `Esc` | Esce dalla modalità schermo intero |
 
 ## 📁 Formati supportati
 
@@ -79,6 +81,8 @@ Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di format
 
 Il salvataggio diretto tramite File System Access API è disponibile nei browser basati su Chromium; sugli altri viene usato il download classico.
 
+Lo schermo intero usa la Fullscreen API: su desktop (Chrome, Edge, Firefox, Safari 16.4+) nasconde tab e barre del browser. Su iPhone Safari il fullscreen degli elementi normali non è supportato — il pulsante mostra un avviso — mentre su Chrome/Edge Android funziona. In alternativa `F11` ottiene lo stesso effetto su desktop.
+
 ## 🧱 Tecnologie utilizzate
 
 - **HTML5** — struttura e drag & drop API
@@ -96,6 +100,12 @@ L'app non invia dati a server: file, immagini e modifiche restano nel browser. L
 - Nessun dato trasmesso a server esterni
 - Nessun cookie o analytics
 - File elaborati solo localmente nel browser
+
+## 🆕 Novità versione 1.7
+
+- **Pulsante schermo intero** (`⛶`) nell'header: nasconde le barre del browser per una vista senza distrazioni
+- Icona e tooltip si aggiornano automaticamente, anche uscendo con `Esc`
+- Layout dedicato in schermo intero: niente margini, angoli arrotondati o ombre attorno all'app
 
 ## 🆕 Novità versione 1.6
 
