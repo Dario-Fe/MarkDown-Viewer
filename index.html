@@ -5,9 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editor e Visualizzatore Markdown</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#3d8fd4">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Markdown">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <style>
@@ -608,9 +613,9 @@
             --text: #1f2937;
             --text-muted: #6b7280;
             --border: #d7dee8;
-            --accent: #2f80ed;
-            --accent-strong: #1f6fd6;
-            --header-bg: linear-gradient(135deg, #243b53, #2f80ed);
+            --accent: #3d8fd4;
+            --accent-strong: #2f7bc0;
+            --header-bg: linear-gradient(135deg, #2563a0, #3d8fd4);
             --shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
             --editor-font-size: 17px;
             --preview-font-size: 20px;
@@ -625,9 +630,9 @@
             --text: #e5e7eb;
             --text-muted: #9aa6b8;
             --border: #3a475b;
-            --accent: #4a9eff;
-            --accent-strong: #2f80ed;
-            --header-bg: linear-gradient(135deg, #0b1220, #1e3a5f);
+            --accent: #7fb4e0;
+            --accent-strong: #3d8fd4;
+            --header-bg: linear-gradient(135deg, #12324d, #2563a0);
             --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
         }
 
@@ -660,6 +665,14 @@
             flex: 0 0 auto;
         }
 
+        .header .header-left {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+            min-width: 0;
+        }
+
         .header::before { display: none; }
 
         .header h1 {
@@ -674,7 +687,21 @@
             position: static;
         }
 
-        .header-title { min-width: 0; }
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .header-title img {
+            width: 26px;
+            height: 26px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+            flex: 0 0 auto;
+        }
+
 
         .header-actions {
             display: flex;
@@ -1110,8 +1137,21 @@
             .content-section { flex-direction: column; }
             .resizer { display: none; }
             .editor-panel, .preview-panel { flex: 1 1 0; min-height: 0; }
-            .view-switch { display: none; }
+            .view-switch {
+                display: inline-flex;
+                flex-direction: column;
+                align-items: center;
+            }
             .header-actions { gap: 4px; }
+            /* sotto 720px le tre icone della view si impilano verticalmente */
+            @media (max-width: 720px) {
+                .view-switch {
+                    flex-direction: column;
+                }
+                .view-switch button {
+                    padding: 4px 8px;
+                }
+            }
             .upload-bar { flex-direction: column; }
             .upload-section {
                 border-radius: 12px 12px 0 0;
@@ -1296,9 +1336,14 @@
 <body>
     <div class="container">
         <div class="header">
-            <div class="header-title">
-                <h1>📝 Editor e Visualizzatore Markdown</h1>
-                <p>Carica e visualizza i tuoi file .md con formattazione elegante</p>
+            <div class="header-left">
+                <div class="header-title">
+                    <img src="assets/favicon-32x32.png" alt="MdUp">
+                    <h1>MdUp - Editor Markdown</h1>
+                </div>
+                <div class="header-subtitle">
+                    <p>Carica e visualizza i tuoi file .md con formattazione elegante</p>
+                </div>
             </div>
             <div class="header-actions">
                 <div class="font-ctrl" title="Dimensione testo editor e anteprima">
