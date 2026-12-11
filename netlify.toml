@@ -1,0 +1,23 @@
+# Configurazione Netlify per MdUp
+# App web statica: nessun build necessario.
+
+[build]
+  publish = "./"
+
+# URL puliti: "/" serve index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# MIME type corretto per la PWA (i browser lo richiedono per installarla)
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Cache a lungo termine per le icone (statiche, non cambiano)
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -6,7 +6,7 @@
 
   **Editor e visualizzatore Markdown** con anteprima in tempo reale, toolbar di formattazione, gestione immagini ed esportazione PDF — tutto in un singolo file HTML.
 
-  [![Deployed on Netlify](https://img.shields.io/badge/deployed%20on-Netlify-3d8fd4?style=for-the-badge&logo=netlify)](#--come-iniziare)
+  [![Live on Netlify](https://img.shields.io/badge/live-mdup.netlify.app-3d8fd4?style=for-the-badge&logo=netlify)](https://mdup.netlify.app/)
   [![License: MIT](https://img.shields.io/badge/license-MIT-3d8fd4?style=for-the-badge)](#-licenza)
 
 </div>
