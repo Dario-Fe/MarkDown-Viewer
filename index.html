@@ -679,7 +679,20 @@
             position: static;
         }
 
-        .header-title { min-width: 0; }
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .header-title img {
+            width: 26px;
+            height: 26px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+            flex: 0 0 auto;
+        }
 
         .header-actions {
             display: flex;
@@ -1302,6 +1315,7 @@
     <div class="container">
         <div class="header">
             <div class="header-title">
+                <img src="icona_mdup.png" alt="MdUp">
                 <h1>MdUp - Editor Markdown</h1>
                 <p>Carica e visualizza i tuoi file .md con formattazione elegante</p>
             </div>
