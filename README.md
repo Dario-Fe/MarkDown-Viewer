@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="icona_mdup-azzurra.png" alt="MdUp Logo" width="96" height="96">
+  <img src="assets/icona_mdup-azzurra.png" alt="MdUp Logo" width="96" height="96">
 
   # MdUp — Editor Markdown
 
@@ -15,7 +15,7 @@
 
 ## 📸 Anteprima
 
-<img src="screenshot-app.jpg" alt="Anteprima dell'app MdUp" width="100%">
+<img src="assets/screenshot-app.jpg" alt="Anteprima dell'app MdUp" width="100%">
 
 ---
 
