@@ -1,6 +1,23 @@
-# 📝 Visualizzatore Markdown
+<div align="center">
 
-Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di formattazione, gestione immagini ed esportazione PDF — **tutto in un singolo file HTML**.
+  <img src="icona_mdup-azzurra.png" alt="MdUp Logo" width="96" height="96">
+
+  # MdUp — Editor Markdown
+
+  **Editor e visualizzatore Markdown** con anteprima in tempo reale, toolbar di formattazione, gestione immagini ed esportazione PDF — tutto in un singolo file HTML.
+
+  [![Deployed on Netlify](https://img.shields.io/badge/deployed%20on-Netlify-3d8fd4?style=for-the-badge&logo=netlify)](#--come-iniziare)
+  [![License: MIT](https://img.shields.io/badge/license-MIT-3d8fd4?style=for-the-badge)](#-licenza)
+
+</div>
+
+---
+
+## 📸 Anteprima
+
+<img src="screenshot-app.jpg" alt="Anteprima dell'app MdUp" width="100%">
+
+---
 
 ## ✨ Caratteristiche
 
@@ -35,15 +52,21 @@ Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di format
 - **Impaginazione A4** con controllo delle interruzioni di pagina e prevenzione dei titoli orfani
 - **Anteprima in tempo reale** durante la digitazione
 
+---
+
 ## 🚀 Come iniziare
 
-1. **Scarica** `index.html` (e `favicon.ico`)
+1. **Scarica** `index.html`
 2. **Apri** il file in un browser moderno
 3. **Carica** un file `.md`, `.markdown` o `.txt` tramite drag & drop o il pulsante
 4. **Modifica** il contenuto nell'editor
 5. **Visualizza** l'anteprima formattata in tempo reale
 6. **Aggiungi** immagini se necessario
 7. **Salva** il `.md` o **esporta** in PDF
+
+> 💡 Puoi usare l'app direttamente online tramite il deploy su Netlify (vedi badge in alto).
+
+---
 
 ## ⌨️ Scorciatoie da tastiera
 
@@ -55,33 +78,36 @@ Editor e visualizzatore Markdown con anteprima in tempo reale, toolbar di format
 | `Ctrl/Cmd + K` | Link |
 | `Esc` | Esce dalla modalità schermo intero |
 
+---
+
 ## 📁 Formati supportati
 
-### File di input
+**File di input**
 - `.md` — Markdown standard
 - `.markdown` — Markdown con estensione estesa
 - `.txt` — Testo semplice
 
-### Immagini
-- JPG/JPEG
-- PNG
-- GIF
-- SVG
+**Immagini**
+- JPG/JPEG, PNG, GIF, SVG
 
-### Output
+**Output**
 - `.md` — salvataggio delle modifiche
 - `.pdf` — PDF immagine (html2pdf) o PDF testuale (stampa del browser)
 
+---
+
 ## 🌐 Compatibilità browser
 
-- ✅ Chrome/Chromium (versioni recenti)
-- ✅ Edge (versioni recenti)
-- ✅ Firefox (versioni recenti)
-- ✅ Safari (versioni recenti)
+| Browser | Supporto |
+| --- | --- |
+| Chrome / Chromium | ✅ Versioni recenti |
+| Edge | ✅ Versioni recenti |
+| Firefox | ✅ Versioni recenti |
+| Safari | ✅ Versioni recenti (16.4+) |
 
 Il salvataggio diretto tramite File System Access API è disponibile nei browser basati su Chromium; sugli altri viene usato il download classico.
 
-Lo schermo intero usa la Fullscreen API: su desktop (Chrome, Edge, Firefox, Safari 16.4+) nasconde tab e barre del browser. Su iPhone Safari il fullscreen degli elementi normali non è supportato — il pulsante mostra un avviso — mentre su Chrome/Edge Android funziona. In alternativa `F11` ottiene lo stesso effetto su desktop.
+---
 
 ## 🧱 Tecnologie utilizzate
 
@@ -91,9 +117,13 @@ Lo schermo intero usa la Fullscreen API: su desktop (Chrome, Edge, Firefox, Safa
 - **Marked.js** — parsing Markdown
 - **html2pdf.js** (html2canvas + jsPDF) — esportazione PDF con resa grafica
 
+---
+
 ## 📡 Nota sull'uso offline
 
 L'app non invia dati a server: file, immagini e modifiche restano nel browser. Le librerie `marked` e `html2pdf` sono però caricate da CDN, quindi **la prima apertura richiede una connessione internet** (poi possono essere servite dalla cache). Per un uso completamente offline, scarica le librerie accanto a `index.html` e aggiorna i percorsi `<script>`.
+
+---
 
 ## 🔒 Privacy
 
@@ -101,21 +131,7 @@ L'app non invia dati a server: file, immagini e modifiche restano nel browser. L
 - Nessun cookie o analytics
 - File elaborati solo localmente nel browser
 
-## 🆕 Novità versione 1.7
-
-- **Pulsante schermo intero** (`⛶`) nell'header: nasconde le barre del browser per una vista senza distrazioni
-- Icona e tooltip si aggiornano automaticamente, anche uscendo con `Esc`
-- Layout dedicato in schermo intero: niente margini, angoli arrotondati o ombre attorno all'app
-
-## 🆕 Novità versione 1.6
-
-- Layout a tutta altezza con pannelli ridimensionabili e tre viste
-- Toolbar Markdown, scorciatoie e contatore parole/caratteri
-- Tema chiaro/scuro e dimensione font regolabile
-- Scroll sincronizzato opzionale
-- Toast, avviso modifiche non salvate e drag & drop globale
-- Nuova esportazione **Stampa / PDF** con testo selezionabile
-- Interfaccia più moderna e piatta
+---
 
 ## 📄 Licenza
 
@@ -129,4 +145,8 @@ Questo progetto è distribuito sotto licenza MIT — vedi il file `license` per 
 
 ---
 
-**Creato per semplificare la vita degli scrittori Markdown**
+<div align="center">
+
+**Creato per semplificare la vita degli scrittori Markdown** 💙
+
+</div>

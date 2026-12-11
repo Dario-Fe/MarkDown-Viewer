@@ -6,3 +6,8 @@ Thumbs.db
 # Local / OS
 .cache/
 .tmp/
+
+# Dipendenze Node (eventuali)
+node_modules/
+package.json
+package-lock.json
