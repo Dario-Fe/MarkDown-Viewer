@@ -6,6 +6,8 @@ Thumbs.db
 # Local / OS
 .cache/
 .tmp/
+# Collegamenti Windows creati dal sistema
+*.lnk
 
 # Dipendenze Node (eventuali)
 node_modules/
