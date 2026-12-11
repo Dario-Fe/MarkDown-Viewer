@@ -615,7 +615,7 @@
             --border: #d7dee8;
             --accent: #7c3aed;
             --accent-strong: #6d28d9;
-            --header-bg: linear-gradient(135deg, #2e1065, #7c3aed);
+            --header-bg: linear-gradient(135deg, #5b21b6, #7c3aed);
             --shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
             --editor-font-size: 17px;
             --preview-font-size: 20px;
@@ -680,6 +680,40 @@
         }
 
         .header-title { min-width: 0; }
+
+        .app-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .app-brand img {
+            width: 46px;
+            height: 46px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+            flex: 0 0 auto;
+        }
+
+        .app-brand-text {
+            min-width: 0;
+        }
+
+        .app-brand-text h1 {
+            font-size: 1.35rem;
+            margin: 0;
+            line-height: 1.2;
+            text-shadow: none;
+        }
+
+        .app-subtitle {
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.88);
+            letter-spacing: 0.3px;
+        }
 
         .header-actions {
             display: flex;
@@ -1302,7 +1336,13 @@
     <div class="container">
         <div class="header">
             <div class="header-title">
-                <h1><img src="icona_mdup.png" alt="Markdown" width="34" height="34" style="vertical-align:middle;margin-right:10px">Editor e Visualizzatore Markdown</h1>
+                <div class="app-brand">
+                    <img src="icona_mdup.png" alt="MdUp" width="46" height="46">
+                    <div class="app-brand-text">
+                        <h1>Editor e Visualizzatore Markdown</h1>
+                        <span class="app-subtitle">MdUp - Editor Markdown</span>
+                    </div>
+                </div>
                 <p>Carica e visualizza i tuoi file .md con formattazione elegante</p>
             </div>
             <div class="header-actions">
