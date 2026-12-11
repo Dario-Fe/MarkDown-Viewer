@@ -9,6 +9,9 @@
   [![Live on Netlify](https://img.shields.io/badge/live-mdup.netlify.app-3d8fd4?style=for-the-badge&logo=netlify)](https://mdup.netlify.app/)
   [![License: MIT](https://img.shields.io/badge/license-MIT-3d8fd4?style=for-the-badge)](#-licenza)
 
+  📘 [Documentazione per sviluppatori](AGENTS.md) — architettura, convenzioni e stato del progetto
+
+
 </div>
 
 ---
